@@ -1,0 +1,295 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #080808;
+    color: white;
+    font-family: 'Inter', sans-serif;
+}
+
+/* NAVBAR */
+
+.navbar {
+    height: 95px;
+    padding: 0 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #080808;
+}
+
+.nav-links a.active {
+    color: #fff024;
+}
+
+.logo img {
+    width: 230px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 32px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #fff024;
+}
+
+.nav-btn {
+    background: #fff024;
+    color: black;
+    padding: 13px 25px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 800;
+}
+
+/* HERO */
+
+.membership-hero {
+    min-height: 100vh;
+    padding: 75px 7% 50px;
+}
+
+.intro {
+    text-align: center;
+    max-width: 750px;
+    margin: 0 auto 65px;
+}
+
+.tag {
+    color: #00cfff;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 3px;
+}
+
+.intro h1 {
+    font-size: clamp(35px, 5vw, 65px);
+    line-height: 1.15;
+    font-weight: 900;
+    margin: 22px 0;
+    letter-spacing: 1px;
+}
+
+.intro h1 span {
+    color: #fff024;
+}
+
+.intro p {
+    color: #aaa;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+/* MEMBERSHIP CARDS */
+
+.plans {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1150px;
+    margin: auto;
+    align-items: stretch;
+}
+
+.plan-card {
+    position: relative;
+    background: linear-gradient(145deg, #151515, #0b0b0b);
+    border: 1px solid #333;
+    border-radius: 18px;
+    padding: 38px 30px;
+    transition: 0.3s;
+}
+
+.plan-card:hover {
+    transform: translateY(-8px);
+    border-color: #fff024;
+}
+
+.popular {
+    box-shadow: 0 0 30px rgba(255,240,36,0.08);
+}
+
+.popular-tag {
+    position: absolute;
+    top: -15px;
+    right: 22px;
+    background: #fff024;
+    color: black;
+    padding: 8px 15px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 900;
+}
+
+.plan-label {
+    color: #00cfff;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.plan-card h2 {
+    font-size: 30px;
+    margin-top: 22px;
+}
+
+.plan-desc {
+    color: #999;
+    font-size: 13px;
+    margin-top: 10px;
+}
+
+.price {
+    font-size: 38px;
+    font-weight: 900;
+    color: #fff024;
+    margin-top: 30px;
+}
+
+.price span {
+    font-size: 12px;
+    font-weight: 500;
+    color: #999;
+}
+
+.line {
+    height: 1px;
+    background: #333;
+    margin: 28px 0;
+}
+
+.plan-card ul {
+    list-style: none;
+}
+
+.plan-card li {
+    color: #ccc;
+    font-size: 13px;
+    margin-bottom: 20px;
+}
+
+.plan-card li::first-letter {
+    color: #fff024;
+}
+
+.plan-btn {
+    display: block;
+    text-align: center;
+    padding: 15px;
+    border: 1px solid #fff024;
+    color: #fff024;
+    border-radius: 30px;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 800;
+    margin-top: 35px;
+    transition: 0.3s;
+}
+
+.plan-btn:hover {
+    background: #fff024;
+    color: black;
+}
+
+.popular .plan-btn {
+    background: #fff02400;
+    color: #fff024;
+}
+
+.popular .plan-btn:hover{
+    background: #fff024;
+    color: black;
+}
+
+/* BOTTOM CTA */
+
+.bottom-note {
+    text-align: center;
+    margin-top: 100px;
+}
+
+.bottom-note h2 {
+    font-size: 30px;
+    letter-spacing: 2px;
+}
+
+.bottom-note p {
+    color: #999;
+    margin: 15px 0 25px;
+}
+
+.bottom-note a {
+    display: inline-block;
+    background: #fff024;
+    color: black;
+    padding: 15px 35px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: 800;
+    font-size: 12px;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 850px) {
+
+    .navbar {
+        height: auto;
+        min-height: 75px;
+        padding: 15px 5%;
+    }
+
+    .logo img {
+        width: 145px;
+    }
+
+    .nav-links {
+        display: none;
+    }
+
+    .plans {
+        grid-template-columns: 1fr;
+        max-width: 430px;
+        gap: 35px;
+    }
+
+    .membership-hero {
+        padding: 60px 6% 40px;
+    }
+
+    .intro {
+        margin-bottom: 55px;
+    }
+
+    .intro h1 {
+        font-size: 36px;
+    }
+
+    .plan-card {
+        padding: 35px 25px;
+    }
+
+    .bottom-note h2 {
+        font-size: 24px;
+    }
+}
